@@ -1,0 +1,28 @@
+{
+  "name": "@pocorchi/pi-screenshots",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Screenshot picker extension for pi coding agent",
+  "author": "pocorschi",
+  "license": "MIT",
+  "keywords": [
+    "pi-package",
+    "pi",
+    "pi-coding-agent",
+    "screenshots",
+    "extension"
+  ],
+  "files": [
+    "index.ts",
+    "README.md"
+  ],
+  "peerDependencies": {
+    "@mariozechner/pi-coding-agent": "*",
+    "@mariozechner/pi-tui": "*"
+  },
+  "pi": {
+    "extensions": [
+      "./index.ts"
+    ]
+  }
+}
